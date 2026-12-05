@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Landytech is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/landytech
+Landytech provides an investment management platform focused on asset aggregation and multigenerational wealth solutions. Their suite includes tools for family offices, private banks, fiduciaries, and asset managers, offering data aggregation, analytics, reporting, and AI‑powered portfolio insights. The platform aims to streamline decision‑making, compliance, and client experience across the wealth management ecosystem.
+
+**Areas:** Company · Investment · Wealth Management · Asset Aggregation · Financial Technology
+
+## Landytech on APIs.io
+
+Everything profiled for Landytech is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/landytech/](https://apis.io/providers/landytech/)** — or go straight to one of the APIs or properties below.
+
+### APIs (4)
+
+- [Landytech Analytics API](https://apis.io/apis/landytech/landytech-analytics-api/) — The Analytics API from Landytech — 1 operation(s) for analytics.
+- [Landytech Entity API](https://apis.io/apis/landytech/landytech-entity-api/) — The Entity API from Landytech — 1 operation(s) for entity.
+- [Landytech Position API](https://apis.io/apis/landytech/landytech-position-api/) — The Position API from Landytech — 1 operation(s) for position.
+- [Landytech Transaction API](https://apis.io/apis/landytech/landytech-transaction-api/) — The Transaction API from Landytech — 1 operation(s) for transaction.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Landytech Agentic Access](https://apis.io/agentic-access/landytech/landytech-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [AnalyticsDataBody](https://apis.io/schemas/landytech/landytech-analytics-data-body/)
+- [AnalyticsResponse](https://apis.io/schemas/landytech/landytech-analytics-response/)
+- [EntityResponse](https://apis.io/schemas/landytech/landytech-entity-response/)
+- [PositionResponse](https://apis.io/schemas/landytech/landytech-position-response/)
+- [TransactionResponse](https://apis.io/schemas/landytech/landytech-transaction-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Landytech Context](https://apis.io/jsonld/landytech/landytech-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Landytech API Rules](https://apis.io/rules/landytech/landytech-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Landytech Authentication](https://apis.io/security/landytech/landytech-authentication/)
+- [Landytech Domain Security](https://apis.io/security/landytech/landytech-domain-security/)
+- [Landytech Trust Center](https://apis.io/security/landytech/landytech-trust-center/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.landytech.com)
+- [Documentation](https://docs.landytech.com)
+- [API reference](https://docs.landytech.com/api-endpoints)
+- [Blog](https://www.landytech.com/blog)
+- [Security](https://www.landytech.com/security)
+- [Compliance](https://www.landytech.com/security)
+- [Privacy policy](https://www.landytech.com/privacy-policy)
+- [GitHub](https://github.com/Landytech)
+
+## API Evangelist rating
+
+**Kin Score 49.4** — developing · rubric 0.27.0 · scored 2026-12-05
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.9 |
+| Contract quality | 59.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 46.9 |
+| Access clarity | 26.3 |
+
+**Agent readiness 34.9** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/landytech/](https://apis.io/providers/landytech/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Landytech: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/landytech/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
